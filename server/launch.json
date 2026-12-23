@@ -1,5 +1,5 @@
 {
-  "displayName": "ftg-journey-af",
+  "displayName": "<INSTANCE_NAME>",
   "availabilityDomain": "<AVAILABILITY_DOMAIN>",
   "compartmentId": "<COMPARTMENT_OCID>",
   "shape": "VM.Standard.E2.1.Micro",
